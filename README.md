@@ -23,3 +23,10 @@ MIT — see [LICENSE](LICENSE).
 
 ---
 Made by **Stable Yogi** · [stableyogi.com](https://stableyogi.com) — free tools, model guides, and a friendly AI-art community.
+
+---
+
+### More free tools by Stable Yogi
+
+Small, free, open tools for local AI art — Forge / Forge Neo, AUTOMATIC1111, and ComfyUI.
+Browse them all at **[github.com/Stable-yogi](https://github.com/Stable-yogi)** · more at **[stableyogi.com](https://stableyogi.com)**.
